@@ -112,6 +112,20 @@ Dataset is **not included** in the repository due to size.
 - Proper evaluation is critical for real-world readiness
 
 ---
+# Traffic Sign Classification
+
+This project classifies traffic signs using CNN and ResNet.
+
+## Dataset
+- [GTSRB Dataset (Kaggle)](https://www.kaggle.com/datasets/meowmeowmeowmeowmeow/gtsrb-german-traffic-sign)
+
+## Notebooks
+- [Scratch CNN](notebooks/02_scratch_cnn_model.ipynb)
+- [ResNet Transfer Learning](notebooks/04_resnet_transfer_learning.ipynb)
+
+## Demo
+- [Run on Google Colab](https://colab.research.google.com/drive/...)
+
 
 ## 📌 Author
 
